@@ -84,6 +84,6 @@ University of Computer Studies, Pyay
 ## 🤝 Connect With Me
 
 - GitHub: [hsu-nyein-san](https://github.com/hsu-nyein-san)
-- LinkedIn: [linkedin.com/in/hsu-nyein-san-2083042b3]
+- LinkedIn: [Connect with me](https://www.linkedin.com/in/hsu-nyein-san-2083042b3/)
 
 I'm open to Junior Full-Stack Developer, Laravel Developer, and Software Developer opportunities.
